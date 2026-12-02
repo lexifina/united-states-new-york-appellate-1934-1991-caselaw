@@ -1,6 +1,6 @@
 # US case law: The intermediate appellate courts of New York, 1934-1991
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of New York, 1934-1991, United States, which global-law reads at `united-states/new-york-appellate-1934-1991/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of New York, 1934-1991, United States, which global-law reads at `united-states/new-york/appellate/1934-1991/caselaw/`.
 
 Every published opinion of the intermediate appellate courts of New York, 1934-1991 in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 249,004 decisions from 1934-01-01 to the end of the source (A.D.2d, A.D., A.D.3d, N.Y.S., Misc., Misc.2d, N.Y. St. Rep., Misc.3d, N.Y. Crim., N.Y., Liquor Tax Rep., Mills Surr. and 4 more).
